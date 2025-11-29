@@ -1,0 +1,7 @@
+{
+  "name": "BrandVisualizer AI",
+  "description": "Visualize your product on merchandise or edit images instantly using Gemini 2.5 Flash Image (Nano Banana).",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
